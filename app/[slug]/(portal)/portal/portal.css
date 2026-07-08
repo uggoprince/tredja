@@ -1,0 +1,47 @@
+.portal-scroll {
+  flex: 1;
+  min-height: 0;
+}
+.portal-scroll::-webkit-scrollbar { width: 10px; }
+.portal-scroll::-webkit-scrollbar-thumb { background: var(--line-strong); border-radius: 99px; border: 3px solid var(--paper); }
+
+.portal-hero {
+  padding: 28px 20px 22px;
+  border-bottom: 0px solid var(--line);
+}
+.portal-hero-in { margin: 0 auto; }
+
+.portal-h1 {
+  margin: 10px 0 0;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+}
+
+.portal-desc {
+  margin: 10px 0 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+.portal-main {
+  margin: 0 auto;
+  padding: 0 0 20px;
+  width: 100%;
+}
+
+@media (max-width: 767px) {
+  .ppd-stats { grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 20px; }
+}
+
+@media (min-width: 768px) {
+  .portal-hero {
+    padding: 64px 0 52px;
+  }
+  .portal-hero-in { padding: 0 40px; }
+  .portal-h1 { font-size: 46px; }
+  .portal-desc { font-size: 16px; max-width: 540px; margin-top: 18px; }
+  .portal-main { padding: 8px 40px 20px; }
+}

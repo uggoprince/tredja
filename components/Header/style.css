@@ -1,0 +1,13 @@
+.header-nav { background: rgba(255,255,255,0.86); backdrop-filter: blur(12px) saturate(150%); -webkit-backdrop-filter: blur(12px) saturate(150%); border-bottom: 1px solid var(--line); flex-shrink: 0; z-index: 10; }
+.header-nav-in { display: flex; align-items: center; justify-content: space-between; }
+.header-brand { align-items: center; gap: 12px; }
+.header-mark { width: 40px; height: 40px; border-radius: 11px; background: var(--color-primary-600); color: #fff; display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-weight: 600; font-size: 16px; box-shadow: 0 2px 8px color-mix(in srgb, var(--color-primary-600) 40%, transparent); }
+[data-look='editorial'] .header-mark { border-radius: 3px; }
+.header-mark.sm { width: 30px; height: 30px; font-size: 12px; border-radius: 8px; }
+.header-name { font-size: 17px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.1; }
+.header-tag { font-family: var(--font-mono); font-size: 11px; color: var(--muted-foreground); margin-top: 2px; }
+.header-navlinks { display: flex; align-items: center; gap: 6px; margin-left: auto; }
+.header-navlinks a { font-family: var(--font-sans); font-size: 13.5px; font-weight: 500; color: var(--ink-soft); background: transparent; padding: 8px 14px; border-radius: 999px; cursor: pointer; transition: all 0.12s ease; text-decoration: none; }
+.header-navlinks a:hover { background: var(--color-primary-50); color: var(--color-primary-700); }
+.header-navlinks a.active { font-weight: 600; color: var(--color-primary-600); }
+.header-open { display: inline-flex; align-items: center; gap: 6px; margin-left: 8px; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.03em; color: var(--paid-ink); background: var(--paid-bg); border: 1px solid color-mix(in srgb, var(--paid) 20%, transparent); border-radius: 999px; padding: 6px 12px; }

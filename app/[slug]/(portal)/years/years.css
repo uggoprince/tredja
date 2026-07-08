@@ -1,0 +1,6 @@
+.year-hero { padding: 24px 0px 0px; border-bottom: 0px solid var(--line); }
+.year-hero h1 { margin: 0; font-size: 46px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.02; max-width: 660px; }
+.year-hero p { margin: 18px 0 0; font-size: 16px; line-height: 1.55; color: var(--ink-soft); max-width: 540px; }
+.year-hero-in { margin: 0 auto; }
+.year-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 38px; }
+.year-main { margin: 0 auto; padding: 0px 0px 20px; width: 100%; }

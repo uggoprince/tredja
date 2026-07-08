@@ -1,0 +1,54 @@
+/* Dues table */
+.ppd-dues-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); overflow: hidden; }
+.ppd-table-wrap { overflow: auto; max-height: 560px; -webkit-overflow-scrolling: touch; }
+table.ppd-table { width: 100%; min-width: 560px; border-collapse: collapse; }
+table.ppd-table thead th { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted-foreground); font-weight: 500; text-align: left; padding: 14px 22px; border-bottom: 1px solid var(--line-strong); background: var(--surface-2); position: sticky; top: 0; z-index: 2; }
+table.ppd-table thead th.num { text-align: right; }
+table.ppd-table tbody td { padding: 14px 22px; border-bottom: 1px solid var(--line); font-size: 14px; vertical-align: middle; }
+table.ppd-table tbody tr:last-child td { border-bottom: none; }
+table.ppd-table tbody tr:hover { background: var(--surface-2); }
+table.ppd-table td.money { font-family: var(--font-mono); font-variant-numeric: tabular-nums; text-align: right; }
+table.ppd-table td.date { font-family: var(--font-mono); font-size: 13px; color: var(--ink-soft); }
+table.ppd-table td.text-cell { color: var(--ink-soft); }
+table.ppd-table tfoot td { padding: 16px 22px; background: var(--surface-2); border-top: 2px solid var(--line-strong); position: sticky; bottom: 0; z-index: 2; }
+table.ppd-table tfoot .tot-label { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted-foreground); }
+table.ppd-table tfoot .tot-val { font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-size: 16px; font-weight: 700; text-align: right; color: var(--ink); }
+table.ppd-table tfoot .tot-val.green { color: var(--paid-ink); }
+table.ppd-table.tight tbody td { padding: 11px 18px; font-size: 13.5px; }
+table.ppd-table.tight .mname { font-weight: 500; }
+table.ppd-table.tight .date { white-space: nowrap; }
+
+/* Editable dues table */
+.tbl-wrap { overflow: auto; max-height: calc(100vh - 300px); -webkit-overflow-scrolling: touch; }
+table.dues { width: 100%; border-collapse: collapse; }
+table.dues thead th { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted-foreground); font-weight: 500; text-align: left; padding: 11px var(--cell-px); border-bottom: 1px solid var(--line-strong); white-space: nowrap; background: var(--surface); position: sticky; top: 0; z-index: 2; }
+table.dues thead th .th-in { display: inline-flex; align-items: center; gap: 6px; }
+table.dues thead th .type-dot { font-family: var(--font-mono); font-size: 9px; color: var(--faint); border: 1px solid var(--line); border-radius: 4px; padding: 1px 4px; }
+table.dues thead th.num, table.dues td.num { text-align: right; }
+table.dues thead th.addcol { text-align: center; color: var(--faint); cursor: pointer; width: 44px; }
+table.dues thead th.addcol:hover { color: var(--accent-ink); }
+
+.col-menu { position: absolute; top: 32px; right: 0; z-index: 30; background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--radius); box-shadow: var(--shadow-pop); padding: 6px; min-width: 158px; text-align: left; }
+.col-menu-h { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted-foreground); padding: 6px 8px 7px; }
+.col-menu button { display: flex; align-items: center; gap: 9px; width: 100%; font-family: var(--font-sans); font-size: 12.5px; color: var(--ink-soft); background: transparent; border: none; border-radius: var(--radius-sm); padding: 7px 8px; cursor: pointer; }
+.col-menu button:hover { background: var(--accent-bg); color: var(--accent-ink); }
+.ct-dot { width: 8px; height: 8px; border-radius: 2px; flex-shrink: 0; }
+
+table.dues tbody td { padding: 0 var(--cell-px); height: var(--row-h); border-bottom: 1px solid var(--line); font-size: 13.5px; color: var(--ink); vertical-align: middle; }
+table.dues tbody tr:last-child td { border-bottom: none; }
+table.dues tbody tr { transition: background 0.1s ease; }
+table.dues tbody tr:hover { background: var(--surface-2); }
+[data-look='soft'] table.dues tbody tr:nth-child(even) { background: rgba(42,34,24,0.018); }
+[data-look='soft'] table.dues tbody tr:hover { background: var(--accent-bg); }
+
+td.money { font-family: var(--font-mono); font-variant-numeric: tabular-nums; text-align: right; font-size: 13.5px; }
+td.date { font-family: var(--font-mono); font-size: 12.5px; color: var(--ink-soft); }
+td.text-cell { color: var(--ink-soft); font-size: 13px; }
+
+table.dues tfoot td { padding: 13px var(--cell-px); border-top: 2px solid var(--line-strong); font-size: 12.5px; background: var(--surface-2); position: sticky; bottom: 0; z-index: 2; }
+table.dues tfoot .tot-label { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted-foreground); }
+table.dues tfoot .tot-val { font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-size: 15px; font-weight: 600; text-align: right; color: var(--ink); }
+table.dues tfoot .tot-val.green { color: var(--paid-ink); }
+
+.addrow { display: flex; align-items: center; gap: 9px; padding: 11px var(--cell-px); color: var(--muted-foreground); font-size: 12.5px; cursor: pointer; border-top: 1px dashed var(--line-strong); transition: all 0.12s ease; }
+.addrow:hover { color: var(--accent-ink); background: var(--accent-bg); }
